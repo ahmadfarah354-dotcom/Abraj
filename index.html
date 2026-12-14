@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>مطعم أبراج العبدلي | دجاج ولحم مع الأرز — Abraj Al Abdali Restaurant</title>
+  <meta name="description" content="قائمة طعام مطعم أبراج العبدلي: وجبات وسدور الدجاج واللحم مع الأرز، الإضافات والمشروبات مع الأسعار. اطلب عبر واتساب. Abraj Al Abdali Restaurant menu: chicken and meat with rice.">
+  <meta name="theme-color" content="#FDCF32">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+
+  <!-- Open Graph / social sharing (og:url and absolute og:image are set at runtime once SITE_CONFIG.siteUrl is filled) -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:site_name" content="مطعم أبراج العبدلي">
+  <meta property="og:title" content="مطعم أبراج العبدلي — دجاج ولحم مع الأرز">
+  <meta property="og:description" content="تصفّح القائمة الكاملة بالأسعار واطلب عبر واتساب.">
+  <meta property="og:image" content="assets/logo.jpg">
+  <meta property="og:locale" content="ar_JO">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Lalezar&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#menu" data-i18n="skip">تخطَّ إلى القائمة</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="مطعم أبراج العبدلي">
+        <span class="brand-logo"><img src="assets/logo-mark.png" alt="شعار مطعم أبراج العبدلي" width="440" height="320"></span>
+        <span class="brand-text">
+          <strong data-i18n="brandName">مطعم أبراج العبدلي</strong>
+          <small data-i18n="brandAlt">Abraj Al Abdali</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <a href="#home" data-i18n="navHome">الرئيسية</a>
+        <a href="#menu" data-i18n="navMenu">القائمة</a>
+        <a href="#about" data-i18n="navAbout">من نحن</a>
+        <a href="#location" data-i18n="navLocation" data-needs="location">الموقع</a>
+        <a href="#contact" data-i18n="navContact" data-needs="contact">تواصل معنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-btn" id="langBtn" type="button" aria-label="Switch to English">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+          <span id="langLabel">EN</span>
+        </button>
+        <button class="cart-btn" id="cartBtn" type="button" aria-label="السلة" aria-controls="cartDrawer" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg>
+          <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة" aria-controls="mainNav" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-eyebrow" data-i18n="heroEyebrow">Abraj Al Abdali Restaurant</p>
+          <h1 class="hero-title">
+            <span data-i18n="heroName">مطعم أبراج العبدلي</span>
+          </h1>
+          <p class="hero-headline" data-i18n="heroHeadline">دجاج ولحم مع الأرز… وجبة لك، وسدر للجَمعة</p>
+          <p class="hero-desc" data-i18n="heroDesc">وجبات فردية وسدور للعائلات من الدجاج واللحم مع الأرز، تُقدَّم مع الخيار باللبن والصلصة الحارة.</p>
+          <div class="hero-cta">
+            <a href="#menu" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 13h6"/></svg>
+              <span data-i18n="ctaMenu">تصفّح القائمة</span>
+            </a>
+            <a href="#" class="btn btn-whatsapp" data-wa-link data-needs="whatsapp" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8z"/><path d="M9 9.5c.3 2 2.2 4.2 4.5 4.8l1.2-1.2 1.8.9-.4 1.4c-3.3.6-7.6-3.3-7.4-6.6L10 8.4l1 1.7z"/></svg>
+              <span data-i18n="ctaWhatsapp">اطلب عبر واتساب</span>
+            </a>
+            <a href="#" class="btn btn-ghost" data-maps-link data-needs="maps" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <span data-i18n="ctaLocation">موقعنا</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-logo">
+          <img src="assets/logo.jpg" alt="شعار مطعم أبراج العبدلي" width="900" height="675">
+        </div>
+      </div>
+      <div class="skyline" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ HIGHLIGHTS ============ -->
+    <section class="highlights" aria-label="مميزات">
+      <div class="container highlights-grid">
+        <div class="highlight">
+          <span class="hl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13h18a9 9 0 0 1-18 0z"/><path d="M8 9c0-1.5 1-2 1-3.5M12 9c0-1.5 1-2 1-3.5M16 9c0-1.5 1-2 1-3.5"/></svg></span>
+          <div><h3 data-i18n="hl1t">دجاج ولحم مع الأرز</h3><p data-i18n="hl1d">قسمان رئيسيان في القائمة: الدجاج مع الأرز واللحم مع الأرز.</p></div>
+        </div>
+        <div class="highlight">
+          <span class="hl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="14" rx="9" ry="4"/><path d="M3 14v1.5c0 2.2 4 4 9 4s9-1.8 9-4V14"/><circle cx="9" cy="5" r="1.6"/><circle cx="15" cy="5" r="1.6"/><circle cx="12" cy="4" r="1.6"/></svg></span>
+          <div><h3 data-i18n="hl2t">سدور للعائلات والمجموعات</h3><p data-i18n="hl2d">من سدر نصف دجاجة حتى ٣ دجاجات، ومن كيلو لحم حتى ٣ كيلو.</p></div>
+        </div>
+        <div class="highlight">
+          <span class="hl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10h14l-1.5 9a2 2 0 0 1-2 1.7h-7a2 2 0 0 1-2-1.7z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg></span>
+          <div><h3 data-i18n="hl3t">مع الخيار باللبن والصلصة الحارة</h3><p data-i18n="hl3d">تُقدَّم الوجبات والسدور مع خيار بلبن وصلصة حارة حسب الحجم.</p></div>
+        </div>
+        <div class="highlight" data-needs="whatsapp">
+          <span class="hl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8z"/></svg></span>
+          <div><h3 data-i18n="hl4t">الطلب عبر واتساب</h3><p data-i18n="hl4d">اختر أصنافك من القائمة وأرسل طلبك برسالة واحدة.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="menu-section" id="menu" aria-labelledby="menuTitle">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="menuKicker">قائمة الطعام</span>
+          <h2 id="menuTitle" data-i18n="menuTitle">القائمة</h2>
+          <p data-i18n="menuIntro">اختر الكمية وأضف أصنافك إلى السلة، ثم أرسل الطلب عبر واتساب.</p>
+        </div>
+
+        <div class="menu-tools">
+          <div class="cat-chips" id="catChips" role="navigation" aria-label="أقسام القائمة"></div>
+          <label class="menu-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+            <input type="search" id="menuSearch" data-i18n-placeholder="searchPh" placeholder="ابحث في القائمة…" aria-label="ابحث في القائمة">
+          </label>
+        </div>
+
+        <div class="menu-categories" id="menuCategories"></div>
+        <p class="menu-empty" id="menuEmpty" hidden data-i18n="noResults">لا توجد أصناف مطابقة لبحثك.</p>
+        <p class="menu-note" id="menuNote"></p>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about" aria-labelledby="aboutTitle">
+      <div class="container about-inner">
+        <div class="about-badge" aria-hidden="true">
+          <img src="assets/logo-mark.png" alt="" width="440" height="320">
+        </div>
+        <div class="about-text">
+          <span class="section-kicker" data-i18n="aboutKicker">من نحن</span>
+          <h2 id="aboutTitle" data-i18n="aboutTitle">مطعم أبراج العبدلي</h2>
+          <p data-i18n="aboutP1">مطعم أبراج العبدلي يقدّم أطباق الدجاج واللحم مع الأرز، كوجبات فردية أو سدور تكفي العائلة والأصدقاء، إلى جانب الإضافات والمشروبات.</p>
+          <p data-i18n="aboutP2">قائمتنا واضحة وأسعارها معروضة لكل صنف، لتختار ما يناسبك بسهولة.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCATION ============ -->
+    <section class="location" id="location" data-needs="location" aria-labelledby="locTitle">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="locKicker">زورونا</span>
+          <h2 id="locTitle" data-i18n="locTitle">الموقع وساعات العمل</h2>
+        </div>
+        <div class="location-grid">
+          <div class="info-card">
+            <div class="info-row" data-needs="address">
+              <span class="info-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <div><h3 data-i18n="addressLbl">العنوان</h3><p id="addressText"></p></div>
+            </div>
+            <div class="info-row" data-needs="hours">
+              <span class="info-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <div><h3 data-i18n="hoursLbl">ساعات العمل</h3><ul class="hours-list" id="hoursList"></ul></div>
+            </div>
+            <a href="#" class="btn btn-primary" data-maps-link data-needs="maps" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l-5 2v14l5-2 6 2 5-2V4l-5 2z"/><path d="M9 4v14M15 6v14"/></svg>
+              <span data-i18n="openMaps">افتح في خرائط Google</span>
+            </a>
+          </div>
+          <div class="map-frame" data-needs="mapEmbed"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" data-needs="contact" aria-labelledby="contactTitle">
+      <div class="container contact-inner">
+        <div>
+          <span class="section-kicker" data-i18n="contactKicker">تواصل معنا</span>
+          <h2 id="contactTitle" data-i18n="contactTitle">جاهز للطلب؟</h2>
+          <p data-i18n="contactDesc">تواصل معنا مباشرة أو أرسل طلبك عبر واتساب.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="#" class="btn btn-light" id="phoneLink" data-needs="phone">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l1.5 4-2 1.3a11 11 0 0 0 7.2 7.2L16 14.5l4 1.5v3a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            <span id="phoneText" dir="ltr"></span>
+          </a>
+          <a href="#" class="btn btn-whatsapp" data-wa-link data-needs="whatsapp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8z"/></svg>
+            <span data-i18n="ctaWhatsapp">اطلب عبر واتساب</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo small"><img src="assets/logo-mark.png" alt="" width="440" height="320"></span>
+        <div><strong data-i18n="brandName">مطعم أبراج العبدلي</strong><small data-i18n="brandAlt">Abraj Al Abdali</small></div>
+      </div>
+      <nav class="footer-nav" aria-label="روابط سريعة">
+        <a href="#menu" data-i18n="navMenu">القائمة</a>
+        <a href="#about" data-i18n="navAbout">من نحن</a>
+        <a href="#location" data-i18n="navLocation" data-needs="location">الموقع</a>
+        <a href="#contact" data-i18n="navContact" data-needs="contact">تواصل معنا</a>
+      </nav>
+      <p class="copyright">© <span id="year"></span> <span data-i18n="brandName">مطعم أبراج العبدلي</span></p>
+    </div>
+  </footer>
+
+  <!-- Mobile floating cart bar -->
+  <button class="cart-bar" id="cartBar" type="button" hidden>
+    <span class="cart-bar-count" id="cartBarCount">0</span>
+    <span data-i18n="viewCart">عرض السلة</span>
+    <strong id="cartBarTotal"></strong>
+  </button>
+
+  <!-- ============ CART DRAWER ============ -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="cart-head">
+      <h2 id="cartTitle"><span data-i18n="cartTitle">سلة الطلب</span> <span class="cart-head-count" id="cartHeadCount"></span></h2>
+      <button class="icon-btn" id="cartClose" type="button" aria-label="إغلاق">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg>
+        <p data-i18n="cartEmpty">سلتك فارغة</p>
+        <small data-i18n="cartEmptyHint">أضف أصنافًا من القائمة لتبدأ طلبك.</small>
+        <a href="#menu" class="btn btn-primary btn-sm" data-close-cart data-i18n="ctaMenu">تصفّح القائمة</a>
+      </div>
+      <ul class="cart-list" id="cartList"></ul>
+
+      <form class="order-form" id="orderForm" novalidate hidden>
+        <h3 data-i18n="orderDetails">تفاصيل الطلب</h3>
+        <label>
+          <span data-i18n="custName">الاسم</span>
+          <input type="text" id="custName" name="name" autocomplete="name" required maxlength="60">
+          <small class="field-error" data-i18n="errName">الرجاء إدخال الاسم</small>
+        </label>
+        <fieldset class="order-type" data-needs="delivery">
+          <legend data-i18n="orderType">طريقة الاستلام</legend>
+          <label><input type="radio" name="type" value="pickup" checked> <span data-i18n="pickup">استلام من المطعم</span></label>
+          <label><input type="radio" name="type" value="delivery"> <span data-i18n="delivery">توصيل</span></label>
+        </fieldset>
+        <label class="address-field" hidden>
+          <span data-i18n="custAddress">عنوان التوصيل</span>
+          <textarea id="custAddress" name="address" rows="2" maxlength="200"></textarea>
+          <small class="field-error" data-i18n="errAddress">الرجاء إدخال عنوان التوصيل</small>
+        </label>
+        <label>
+          <span><span data-i18n="notes">ملاحظات</span> <em data-i18n="optional">(اختياري)</em></span>
+          <textarea id="custNotes" name="notes" rows="2" maxlength="300"></textarea>
+        </label>
+      </form>
+    </div>
+
+    <div class="cart-foot" id="cartFoot" hidden>
+      <div class="cart-summary">
+        <span><span data-i18n="itemsCount">عدد الأصناف</span>: <strong id="sumCount">0</strong></span>
+        <span class="subtotal"><span data-i18n="subtotal">المجموع</span>: <strong id="sumTotal"></strong></span>
+      </div>
+      <p class="cart-disclaimer" id="cartDisclaimer" data-i18n="disclaimer">المجموع تقديري حسب أسعار القائمة، ويؤكد المطعم الطلب والسعر النهائي.</p>
+      <button class="btn btn-whatsapp btn-block" id="checkoutBtn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8z"/></svg>
+        <span data-i18n="sendOrder">أرسل الطلب عبر واتساب</span>
+      </button>
+      <p class="wa-missing" id="waMissing" hidden data-i18n="waMissing">الطلب عبر واتساب غير متاح حاليًا.</p>
+      <button class="btn-link" id="clearCart" type="button" data-i18n="clearCart">إفراغ السلة</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
