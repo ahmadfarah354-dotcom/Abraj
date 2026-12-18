@@ -1,0 +1,12 @@
+{
+  "name": "مطعم أبراج العبدلي",
+  "short_name": "أبراج العبدلي",
+  "icons": [
+    { "src": "assets/favicon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#FFC929",
+  "background_color": "#FFC929",
+  "display": "browser",
+  "start_url": "/"
+}
