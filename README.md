@@ -10,7 +10,7 @@
 `whatsapp`, `phone`, `mapsUrl`, `address`, `hours`, `siteUrl`.
 الأقسام والأزرار التي تعتمد على قيمة فارغة تبقى مخفية.
 
-بعد النشر استبدل `YOUR-DOMAIN` في `robots.txt` و `sitemap.xml`.
+النطاق: `abrajresturant.com` — رقم واتساب: 0796667393.
 
 ## الملفات
 | الملف | الوصف |
